@@ -1,0 +1,79 @@
+/*--------ALL THE COLORS USED--------*/
+:root {
+  --background-color: hsl(47, 88%, 63%);
+  --container-color: hsl(0, 0%, 100%);
+  --article-color: hsl(0, 0%, 42%);
+  --highlight-color: hsl(0, 0%, 7%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Figtree', sans-serif;
+  background: var(--background-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px; 
+}
+
+p, h1 {
+  margin-bottom: 10px;
+  
+}
+
+.container {
+  background-color: var(--container-color);
+  padding: 20px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 10px 10px 0px black;
+}
+
+.html {
+  font-weight: bold;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  padding: 0;
+}
+
+.head {
+  background-color: var(--background-color);
+  padding: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-top: 20px;
+  display: inline-block;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-bottom: 20px;
+
+}
+
+.article {
+  color: var(--article-color);
+  
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.name {
+  font-weight: bold;
+}
